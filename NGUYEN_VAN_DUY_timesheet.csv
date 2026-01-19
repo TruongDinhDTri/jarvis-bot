@@ -1,0 +1,43 @@
+日付,曜日,対象サービス,プロジェクト略称,作業担当者,開始時,終了時,休憩時,実働時,作業場,作業名称
+2025/12/01,月,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/01,月,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,"開発 `*, Rebase + Merged, BCLIST-728, Fix BCLIST-695"
+2025/12/02,火,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/02,火,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,"開発 `*, Review BCLIST-733, Do BCLIST-612"
+2025/12/03,水,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/03,水,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,"開発 `*, BCLIST-639, Review BCLIST-703"
+2025/12/04,木,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/04,木,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,開発 Empty or day off
+2025/12/05,金,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/05,金,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,"開発 Review BCLIST-239, BCLIST-679, BCLIST-639"
+2025/12/08,月,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/08,月,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,"開発 `*, Fix BCLIST-683, BCLIST-639, Review BCLIST-716"
+2025/12/09,火,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/09,火,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,開発 Empty or day off
+2025/12/10,水,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/10,水,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,"開発 BCLIST-695, Review BCLIST-692"
+2025/12/11,木,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/11,木,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,"開発 BCLIST-695, Do BCLIST-261, Review BCLIST-248, Review BCLIST-740, Review BCLIST-692"
+2025/12/12,金,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/12,金,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,"開発 BCLIST-695, Review BCLIST-255, Review BCLIST-740, Review BCLIST-692, QA BCLIST-681"
+2025/12/15,月,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/15,月,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,開発 Empty or day off
+2025/12/16,火,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/16,火,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,開発 Empty or day off
+2025/12/17,水,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/17,水,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,"開発 `*, Fix BCLIST-695, Fix BCLIST-639, Review BCLIST-716, New task?"
+2025/12/18,木,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/18,木,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,開発 Empty or day off
+2025/12/19,金,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/19,金,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,"開発 `*, Rebase + Merged, BCLIST-728, Fix BCLIST-695"
+2025/12/22,月,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/22,月,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,"開発 Review BCLIST-406, Review BCLIST-733, QA BCLIST-715"
+2025/12/23,火,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/23,火,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,"開発 `*, Fix BCLIST-695, QA BCLIST-711, Review BCLIST-719"
+2025/12/24,水,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/24,水,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,"開発 `*, Do BCLIST-429, Fix BCLIST-728, Review BCLIST-406"
+2025/12/25,木,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/25,木,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,開発 Empty or day off
+2025/12/26,金,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/26,金,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,開発 Empty or day off
+2025/12/29,月,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:00,8:30,0:00,0:30,ベトナム,MTG
+2025/12/29,月,新規事業,bcr_BuyeeConnect-2-4,NGUYEN VAN DUY,8:30,17:00,1:00,7:30,ベトナム,"開発 `*, Review BCLIST-733, Do BCLIST-612"
